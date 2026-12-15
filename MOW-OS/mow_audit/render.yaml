@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: mow-os
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: mow-os-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MOW_DB_PATH
+        value: /var/data/mow_os.sqlite
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: MOW_ADMIN_PASSWORD
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

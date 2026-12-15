@@ -1,0 +1,10 @@
+{
+  "name": "mow-os-printer-bridge",
+  "version": "2.0.0",
+  "description": "Secure Local Windows ESC/POS Thermal Printer Bridge (58mm & 80mm) for MOW OS — MEALS ON WHEELS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "MOW OS — Meals on Wheels",
+  "description": "Complete Food Cart Management System for MEALS ON WHEELS (Fast Food & Mojito Café). Stop. Scan. Eat. Refresh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

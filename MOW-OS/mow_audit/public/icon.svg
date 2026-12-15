@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#111111"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" stroke="#FACC15" stroke-width="12" stroke-opacity="0.35"/>
+  <circle cx="256" cy="240" r="128" stroke="#FACC15" stroke-width="24"/>
+  <circle cx="256" cy="240" r="32" fill="#FACC15"/>
+  <path d="M256 112V192M256 288V368M128 240H208M304 240H384M166 150L222 206M290 274L346 330M346 150L290 206M222 274L166 330" stroke="#FACC15" stroke-width="16" stroke-linecap="round"/>
+  <rect x="116" y="392" width="280" height="48" rx="12" fill="#FACC15"/>
+  <text x="256" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="#111111" letter-spacing="3">MOW OS</text>
+</svg>
